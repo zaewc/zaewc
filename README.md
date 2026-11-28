@@ -100,16 +100,24 @@
   
 </details>
 
-<!-- <br/>
+
+
 
 ## 📊 Stats
 
-[![contrail](http://ssh.gsmsv.site:25140/api/users/zaewc/card.svg)](http://ssh.gsmsv.site:25140/?user=zaewc) <img
-  src="https://gitfut.com/zaewc.png?country=KR"
-  width="200"
-  alt="My GitFut card"
-/>
-<br/> -->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zaewc&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaewc&layout=compact&theme=transparent&hide_border=true" height="165" />
+  
+  <img src="https://streak-stats.demolab.com?user=zaewc&theme=transparent&hide_border=true" />
+  
+  <img src="https://github-profile-trophy.vercel.app/?username=zaewc&theme=flat&no-frame=true&no-bg=true&column=7" />
+  
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zaewc&theme=github-compact&hide_border=true&bg_color=transparent" width="100%" />
+  
+  <img src="https://gitfut.com/zaewc.png?country=KR" width="200" alt="GitFut" />
+</div>
+
 <br/>
 
 ## ☕ [Buy me coffee](http://aq.gy/f/9LOJx)
